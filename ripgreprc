@@ -1,0 +1,16 @@
+# Used only by <leader>fG (live grep that skips build/vendor folders).
+--glob=!.git
+--glob=!node_modules
+--glob=!dist
+--glob=!build
+--glob=!target
+--glob=!out
+--glob=!.venv
+--glob=!venv
+--glob=!__pycache__
+--glob=!.next
+--glob=!*.min.js
+--glob=!*.min.css
+--glob=!*.map
+--glob=!*lock.json
+--glob=!*.lock
